@@ -15,8 +15,6 @@
 
 > A Python developer passionate about Artificial Intelligence and Machine Learning. I build practical projects, train and evaluate models, and explore AI across its major domains.
 
-### Interests
-
 <p>
 <img src="https://img.shields.io/badge/Artificial_Intelligence-2A3350?style=flat-square" alt="Artificial Intelligence"/>&nbsp;<img src="https://img.shields.io/badge/Machine_Learning-2A3350?style=flat-square" alt="Machine Learning"/>&nbsp;<img src="https://img.shields.io/badge/Deep_Learning-2A3350?style=flat-square" alt="Deep Learning"/>&nbsp;<img src="https://img.shields.io/badge/NLP-2A3350?style=flat-square" alt="NLP"/>&nbsp;<img src="https://img.shields.io/badge/Computer_Vision-2A3350?style=flat-square" alt="Computer Vision"/>&nbsp;<img src="https://img.shields.io/badge/Generative_AI-2A3350?style=flat-square" alt="Generative AI"/>
 </p>
@@ -27,12 +25,27 @@
 
 <table>
   <tr>
-    <td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Muhaimin-Mashrafi/Corpverse"><b>CropVerse</b></a><br/>
       A crop marketplace web app connecting farmers and buyers, with admin approval, price trend charts and crop disease reports.<br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-1A1B26?style=flat-square&logo=nodedotjs&logoColor=9ECE6A" alt="Node.js"/>
-      <img src="https://img.shields.io/badge/Express-1A1B26?style=flat-square&logo=express&logoColor=C9D1D9" alt="Express"/>
-      <img src="https://img.shields.io/badge/MySQL-1A1B26?style=flat-square&logo=mysql&logoColor=7DCFFF" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Node.js-1A1B26?style=flat-square&logo=nodedotjs&logoColor=9ECE6A" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-1A1B26?style=flat-square&logo=express&logoColor=C9D1D9" alt="Express"/> <img src="https://img.shields.io/badge/MySQL-1A1B26?style=flat-square&logo=mysql&logoColor=7DCFFF" alt="MySQL"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Muhaimin-Mashrafi/garbage-classification"><b>Garbage Classification</b></a><br/>
+      Image classifier for 10 types of waste. A fine-tuned EfficientNet-B6 reaches 94% test accuracy, with a Gradio demo.<br/><br/>
+      <img src="https://img.shields.io/badge/PyTorch-1A1B26?style=flat-square&logo=pytorch&logoColor=BB9AF7" alt="PyTorch"/> <img src="https://img.shields.io/badge/Gradio-1A1B26?style=flat-square&logo=gradio&logoColor=FF9E64" alt="Gradio"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Muhaimin-Mashrafi/fragrance-shelf"><b>Fragrance Shelf</b></a> &nbsp;<a href="https://muhaimin-mashrafi.github.io/fragrance-shelf/"><sub>live demo</sub></a><br/>
+      A personal perfume collection site with scent-note pyramids, longevity and weather guidance, and a wishlist.<br/><br/>
+      <img src="https://img.shields.io/badge/HTML-1A1B26?style=flat-square&logo=html5&logoColor=FF9E64" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1A1B26?style=flat-square&logo=css3&logoColor=7AA2F7" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-1A1B26?style=flat-square&logo=javascript&logoColor=E0AF68" alt="JavaScript"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Muhaimin-Mashrafi/Portfolio"><b>Portfolio</b></a> &nbsp;<a href="https://muhaimin-mashrafi.github.io/Portfolio/"><sub>live site</sub></a><br/>
+      My personal portfolio, a static site built with Next.js, TypeScript and Tailwind, deployed on GitHub Pages.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-1A1B26?style=flat-square&logo=nextdotjs&logoColor=C9D1D9" alt="Next.js"/> <img src="https://img.shields.io/badge/TypeScript-1A1B26?style=flat-square&logo=typescript&logoColor=7AA2F7" alt="TypeScript"/> <img src="https://img.shields.io/badge/Tailwind-1A1B26?style=flat-square&logo=tailwindcss&logoColor=7DCFFF" alt="Tailwind"/>
     </td>
   </tr>
 </table>
@@ -41,51 +54,16 @@
 
 ### Tech Stack
 
-###### LANGUAGES
-
-<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="44" height="44" alt="Python" title="Python"/></a>&nbsp;&nbsp;
-<a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="44" height="44" alt="Java" title="Java"/></a>&nbsp;&nbsp;
-<a href="https://isocpp.org"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++" title="C++"/></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" title="JavaScript"/></a>&nbsp;&nbsp;
-<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" title="TypeScript"/></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML" title="HTML"/></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS" title="CSS"/></a>
-
-###### AI & MACHINE LEARNING
-
-<a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="44" height="44" alt="PyTorch" title="PyTorch"/></a>&nbsp;&nbsp;
-<a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="44" height="44" alt="TensorFlow" title="TensorFlow"/></a>&nbsp;&nbsp;
-<a href="https://scikit-learn.org"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="44" height="44" alt="scikit-learn" title="scikit-learn"/></a>&nbsp;&nbsp;
-<a href="https://opencv.org"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="44" height="44" alt="OpenCV" title="OpenCV"/></a>
-
-###### WEB & BACKEND
-
-<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" title="React"/></a>&nbsp;&nbsp;
-<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" title="Node.js"/></a>&nbsp;&nbsp;
-<a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="Express" title="Express"/></a>&nbsp;&nbsp;
-<a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" height="44" alt="FastAPI" title="FastAPI"/></a>&nbsp;&nbsp;
-<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt="MySQL" title="MySQL"/></a>&nbsp;&nbsp;
-<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="44" height="44" alt="MongoDB" title="MongoDB"/></a>
-
-###### TOOLS
-
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" title="Git"/></a>&nbsp;&nbsp;
-<a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" title="GitHub"/></a>&nbsp;&nbsp;
-<a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code" title="VS Code"/></a>&nbsp;&nbsp;
-<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" title="Docker"/></a>&nbsp;&nbsp;
-<a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" title="Linux"/></a>&nbsp;&nbsp;
-<a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="Figma" title="Figma"/></a>&nbsp;&nbsp;
-<a href="https://www.postman.com"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="44" height="44" alt="Postman" title="Postman"/></a>
-
-###### AI ASSISTANTS
-
-<a href="https://claude.ai"><img src="assets/icons/claude.svg" width="44" height="44" alt="Claude" title="Claude"/></a>&nbsp;&nbsp;
-<a href="https://chatgpt.com"><img src="assets/icons/chatgpt.svg" width="44" height="44" alt="ChatGPT" title="ChatGPT"/></a>&nbsp;&nbsp;
-<a href="https://antigravity.google"><img src="assets/icons/antigravity.svg" width="44" height="44" alt="Antigravity" title="Antigravity"/></a>
-<br/><br/>
+<table>
+  <tr><td><sub><b>LANGUAGES</b></sub></td><td><img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&theme=dark&perline=10" height="28" alt="python,java,cpp,js,ts,html,css"/></td></tr>
+  <tr><td><sub><b>AI / ML</b></sub></td><td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark&perline=10" height="28" alt="pytorch,tensorflow,sklearn,opencv"/></td></tr>
+  <tr><td><sub><b>WEB &amp; BACKEND</b></sub></td><td><img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,mysql,mongodb&theme=dark&perline=10" height="28" alt="react,nodejs,express,fastapi,mysql,mongodb"/></td></tr>
+  <tr><td><sub><b>TOOLS</b></sub></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,figma,postman&theme=dark&perline=10" height="28" alt="git,github,vscode,docker,linux,figma,postman"/></td></tr>
+  <tr><td><sub><b>AI ASSISTANTS</b></sub></td><td><img src="assets/icons/claude.svg" width="30" height="30" alt="claude" title="claude"/>&nbsp;<img src="assets/icons/chatgpt.svg" width="30" height="30" alt="chatgpt" title="chatgpt"/>&nbsp;<img src="assets/icons/antigravity.svg" width="30" height="30" alt="antigravity" title="antigravity"/></td></tr>
+</table>
 
 <details>
-<summary><b>What each tool is for</b></summary>
+<summary><sub>What each tool is for</sub></summary>
 <br/>
 
 | Tool | What it is |
@@ -126,19 +104,19 @@
 
 ### GitHub Stats
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Muhaimin-Mashrafi&show_icons=true&hide_border=true&bg_color=1A1B26&title_color=7AA2F7&text_color=A9B1D6&icon_color=7DCFFF" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhaimin-Mashrafi&layout=compact&hide_border=true&bg_color=1A1B26&title_color=7AA2F7&text_color=A9B1D6" alt="Top languages"/>
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Muhaimin-Mashrafi&show_icons=true&hide_border=true&bg_color=1A1B26&title_color=7AA2F7&text_color=A9B1D6&icon_color=7DCFFF" alt="GitHub stats"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhaimin-Mashrafi&layout=compact&hide_border=true&bg_color=1A1B26&title_color=7AA2F7&text_color=A9B1D6" alt="Top languages"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-### Connect
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1A1B26?style=flat-square&logo=githubpages&logoColor=7AA2F7)](https://muhaimin-mashrafi.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1B26?style=flat-square&logo=linkedin&logoColor=7AA2F7)](https://www.linkedin.com/in/abdullah-al-muhaimin-a3ba37292/)
 [![GitHub](https://img.shields.io/badge/GitHub-1A1B26?style=flat-square&logo=github&logoColor=C9D1D9)](https://github.com/Muhaimin-Mashrafi)
 
-<p align="center">
-  <sub>Evolving through code, logic, and intelligent systems.</sub>
-</p>
+<sub>Evolving through code, logic, and intelligent systems.</sub>
+
+</div>
